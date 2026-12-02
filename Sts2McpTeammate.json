@@ -1,0 +1,11 @@
+{
+  "id": "Sts2McpTeammate",
+  "name": "STS2 MCP Local Teammate",
+  "author": "Antigravity",
+  "description": "Native in-mod MCP (Streamable HTTP) server with in-game startup menu and floating real-time Antigravity chat overlay, zero external proxy.",
+  "version": "0.4.6",
+  "min_game_version": "0.114.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false
+}

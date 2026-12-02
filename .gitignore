@@ -1,0 +1,17 @@
+# Build & release outputs (packaged zips are published on GitHub Releases)
+dist/
+release/
+bin/
+obj/
+build.rsp
+*.user
+*.suo
+.vs/
+.vscode/
+
+# Local private dev notes & backups
+DEV_REPORT_*.md
+HANDOVER.md
+*.bak
+__pycache__/
+*.pyc
